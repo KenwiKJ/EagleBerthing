@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "PowerShell(npx tsc --noEmit --jsx react-jsx --esModuleInterop --skipLibCheck \"src/pages/addhovicpopup/AddHovicPopUp.tsx\" 2>&1)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(grep -rnE '>\\(Hrs|Gangs|B\\)<|^\\\\s+Berth Suggest$|>\\\\{label\\\\}<' src/pages/graphmanageberth/)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
